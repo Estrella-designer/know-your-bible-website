@@ -1,0 +1,1 @@
+This is Know Your Bible an app (Website) pp seeks to resuscitate the dying flame of Christian Religious Studies by igniting the curiosity of young people, encouraging them to study their Bibles and grow spiritually, morally, and mentally.
