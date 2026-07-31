@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!--Meta-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+
+    <!--Title-->
+    <title>Know Your Bible - Login/Registration</title>
+
+    <!--CSS Files-->
+    <link rel="stylesheet" href="css/login_reg.css">
+    <link rel="stylesheet" href="css/login_reg_responsive.css">
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="#" />
+    <link rel="stylesheet" href="css/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+
+    <!--Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Fuzzy+Bubbles:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans&display=swap" rel="stylesheet">
+
+    <!--Icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="login-registration">
+
+            <form action="" class="login-form">
+                <h2 class="title">Login</h2>
+
+                <div class="form-message form-message--error">Username or Password is Outtaline</div>
+
+                <div class="input-field">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Username" id="username" autofocus></input>
+                </div>
+
+                <div class="input-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" id="password"></input>
+                </div>
+
+                <div class="remember-me">
+                    <label>
+                        <input type="checkbox" name="item" checked>
+                        <span class="text-checkbox">Remember me</span>
+                    </label>
+
+                    <!--<a href="#">forgot password?</a>-->
+                </div>
+
+                <input type="submit" value="Login" class="btn" onclick="login()">
+
+                <!--<p class="social-text"> Or login with a social platform</p>
+
+                    <div class="social-media">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div> -->
+
+                <p class="account-text">Don't have an account? <a id="register-btn2">Register</a></p>
+            </form>
+
+
+            <form action="" class="registration-form">
+                <h2 class="title">Register</h2>
+
+                <div class="input-field">
+                    <i class="fas fa-user"></i>
+                    <input type="text" placeholder="Username" id="username"></input>
+                </div>
+
+                <div class="input-field">
+                    <i class="fas fa-envelope"></i>
+                    <input type="text" placeholder="Email" id="email"></input>
+                </div>
+
+                <div class="input-field">
+                    <i class="fas fa-lock"></i>
+                    <input type="password" placeholder="Password" id="password"></input>
+                </div>
+
+                <div class="remember-me">
+                    <label>
+                        <input type="checkbox" name="item" checked>
+                        <a href="home.html"><span class="text-checkbox">Remember me</span></a>
+                    </label>
+                </div>
+
+                <input type="submit" value="Register" class="btn" onclick="register()">
+
+                <!--<p class="social-text"> Or login with a social platform</p>
+
+                    <div class="social-media">
+                        <a href="#" class="social-icon">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-google"></i>
+                        </a>
+                        <a href="" class="social-icon">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>-->
+
+                <p class="account-text">Already have an account? <a id="login-btn2">Login</a></p>
+            </form>
+
+        </div>
+
+        <div class="panels-container">
+            <div class="panel left-panel">
+                <div class="content">
+                    <h3>Member of KYB?</h3>
+                    <p>Click the button to continue your adventure where you left off,
+                        and who knows what knowledge you'll gain this time at Know Your Bible.</p>
+                    <button class="btn" id="login-btn">Login</button>
+                </div>
+                <img src="images/login.svg" alt="login image" class="image">
+            </div>
+
+            <div class="panel right-panel">
+                <div class="content">
+                    <h3>New to KYB?</h3>
+                    <p>Click the button to begin a new journey,
+                        and you might.</p>
+                    <button class="btn" id="register-btn">Register</button>
+                </div>
+                <img src="images/register.svg" alt="register image" class="image">
+            </div>
+        </div>
+
+    </div>
+
+    <script src="js/login_reg.js"></script>
+
+</body>
+<script type="module">
+    // Import the functions you need from the SDKs you need
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.13.0/firebase-app.js";
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.13.0/firebase-auth.js";
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.13.0/firebase-database.js";
+        // TODO: Add SDKs for Firebase products that you want to use
+        // https://firebase.google.com/docs/web/setup#available-libraries
+</script>
+<script src="js/login_reg.js"></script>
+
+</html>

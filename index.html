@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Basic -->
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- Mobile Metas -->
+    <meta name="viewport" content="width=device-width, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <!-- Site Metas -->
+    <title>Know Your Bible - Home</title>
+    <meta name="keywords" content="">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="#" />
+    <link rel="stylesheet" href="css/w3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="favicon_io/site.webmanifest">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- Pogo Slider CSS -->
+    <link rel="stylesheet" href="css/pogo-slider.min.css" />
+    <!-- Site CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="css/responsive.css" />
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css" />
+
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+</head>
+
+<body id="home" data-spy="scroll" data-target="#navbar-wd" data-offset="98">
+
+    <!-- LOADER -->
+    <div id="preloader">
+        <div class="loader">
+            <img src="images/loader.gif" alt="#" />
+        </div>
+    </div>
+    <!-- end loader -->
+    <!-- END LOADER -->
+
+    <!-- Start header -->
+    <header class="top-header">
+        <nav class="navbar header-nav navbar-expand-lg">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html"><img src="images/logo.png" alt="image"></a>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbar-wd"
+                    aria-controls="navbar-wd" aria-expanded="false" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbar-wd">
+                    <ul class="navbar-nav">
+                        <li><a class="nav-link active">Home</a></li>
+                        <div class="dropdown_nav">
+                            <li><a class="nav-link dropbtn" onclick="showdropdownbox()">Projects <i class="fa fa-caret-down"></i></a></li>
+                            <div class="dropdown_nav-content" id="dropdown_nav-contentjs">
+                                <a href="scripturequizzers.html">Scripture Quizzers</a>
+                                <a href="techsummercamp.html">Tech Summer Camp</a>
+                                <a href="kiddiesandteensclub.html">Kiddies and Teens Club</a>
+                            </div>
+                        </div>
+                        <li><a class="nav-link" href="about.html">About</a></li>
+                        <li><a class="nav-link" href="quizzes.html">Quizzes</a></li>
+                        <li><a class="nav-link" href="merch.html">Merch</a></li>
+
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <script>
+        function showdropdownbox() {
+
+            document.getElementById("dropdown_nav-contentjs").classList.toggle("showdropdownbox");
+        }
+
+        window.onclick = function (e) {
+            if (!e.target.matches('.dropbtn')) {
+                var dropdown =
+                    document.getElementById("dropdown_nav-contentjs");
+                if (dropdown.classList.contains('showdropdownbox')) {
+                    dropdown.classList.remove('showdropdownbox');
+                }
+            }
+        }
+    </script>
+    <!-- End header -->
+
+    <!-- Start Banner -->
+    <div class="ulockd-home-slider">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="pogoSlider" id="js-main-slider">
+
+                    <div class="pogoSlider-slide" style="background-image:url(images/full_logo.png); ">
+                    </div>
+
+                    <div class="pogoSlider-slide" style="background-image:url(images/Scripturequizzers_img.png);">
+                    </div>
+
+                    <div class="pogoSlider-slide" style="background-image:url(images/kiddies_and_teens_club_logo.png);">
+                    </div>
+
+                    <!-- .pogoSlider -->
+                </div>
+            </div>
+        </div>
+        <!-- End Banner -->
+
+        <!-- section -->
+        <div class="section margin-top_50">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 layout_padding_2 js-scroll slide-left">
+                        <div class="full">
+                            <div class="heading_main text_align_left">
+                                <h2>Welcome To <span>Know Your Bible</span></h2>
+                            </div>
+                            <div class="full">
+                                <p class="description_body">Know our Bible is a monthly Bible exposition where the
+                                    hidden treasure in the scripture will be brought to limelight for the benefit of all
+                                    Christians. It is an educational platform that aim to resuscitate the dying flame of
+                                    Religious Studies in Nigeria secondary schools through our weekly, monthly,
+                                    quarterly and annual bible quiz competitions via online and offline medium and the
+                                    annual inter school competition. using an online game as a mechanism.</p>
+                            </div>
+                            <div class="full">
+                                <a class="hvr-radial-out button-theme" href="about.html">See More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 js-scroll slide-right">
+                        <div class="full about_video_container">
+                            <!-- The video -->
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/dTeJdK6uZ2w"
+                                title="YouTube video player" frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end section -->
+
+        <br><br>
+
+        <!-- section -->
+        <div class="section layout_padding silver_bg">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 js-scroll slide-left">
+                        <div class="full float-right_img">
+                            <img class="img-responsive" src="images/app_img.png" alt="#" />
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 js-scroll slide-right">
+                        <div class="full">
+                            <div class="heading_main text_align_left">
+                                <h2>The <span>Know Your Bible Application</span></h2>
+                            </div>
+                            <div class="full">
+                                <p class="description_body">COMING SOON!!!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end section -->
+
+        <br><br>
+
+        <!-- section -->
+        <div class="section layout_padding padding_bottom-0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-6 js-scroll slide-left">
+                        <div class="full">
+                            <div class="heading_main text_align_left">
+                                <h2> <span>Merch</span></h2>
+                            </div>
+                            <div class="full">
+                                <p class="description_body">We would like you to take a few minute to check out our
+                                    store and make some purchase from us.
+
+                                    This is a way of encouraging our little beginning.</p>
+                            </div>
+                            <div class="full">
+                                <a class="hvr-radial-out button-theme" href="merch.html">See More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 js-scroll slide-right">
+
+
+                        <div class="slideshow_merch-container ">
+
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/hoodie_img.png" style="width:100%; ">
+                                <div class="textslideshow_merch">Hoodie</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/sweatshirt_img.png" style="width:100%;">
+                                <div class="textslideshow_merch">Sweat Shirt</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/tshirt_img.png" style="width:100%;">
+                                <div class="textslideshow_merch">T-shirt</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/flashcards_60trmd.png" style="width:100%;">
+                                <div class="textslideshow_merch">Flash Cards (60 Things Real Men Do)</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/theoldtestamentoverview_img.png" style="width:100%;">
+                                <div class="textslideshow_merch">The Old Testament Overview</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/a-zbiblestories_img.jpeg" style="width:100%;">
+                                <div class="textslideshow_merch">A-Z Bible Stories</div>
+                            </div>
+
+                            <div class="mySlides_merch fadeslideshow_merch">
+                                <img src="images/anchorboardgame_img.png" style="width:100%;">
+                                <div class="textslideshow_merch">Anchor board Game</div>
+                            </div>
+
+                            <p class="prevslideshow_merch" onclick="plusSlides(-1)">❮</p>
+                            <p class="nextslideshow_merch" onclick="plusSlides(1)">❯</p>
+
+                        </div>
+
+
+                        <div style="text-align:center">
+                            <span class="dotslideshow_merch" onclick="currentSlide(1)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(2)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(3)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(4)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(5)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(6)"></span>
+                            <span class="dotslideshow_merch" onclick="currentSlide(7)"></span>
+                        </div>
+
+
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <script type="text/javascript">
+            let slideIndex = 1;
+            showSlides(slideIndex);
+
+            function plusSlides(n) {
+                showSlides(slideIndex += n);
+            }
+
+            function currentSlide(n) {
+                showSlides(slideIndex = n);
+            }
+
+            function showSlides(n) {
+                let i;
+                let slides = document.getElementsByClassName("mySlides_merch");
+                let dots = document.getElementsByClassName("dotslideshow_merch");
+                if (n > slides.length) { slideIndex = 1 }
+                if (n < 1) { slideIndex = slides.length }
+                for (i = 0; i < slides.length; i++) {
+                    slides[i].style.display = "none";
+                }
+                for (i = 0; i < dots.length; i++) {
+                    dots[i].className = dots[i].className.replace(" active", "");
+                }
+                slides[slideIndex - 1].style.display = "block";
+                dots[slideIndex - 1].className += " active";
+            }
+        </script>
+
+        <!-- end section -->
+
+        <br><br>
+
+        <!-- section -->
+        <div class="section layout_padding padding_bottom-0">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="full">
+                            <div class="heading_main text_align_center">
+                                <h2><span>Contact</span></h2>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end section -->
+        <!-- section -->
+        <div class="section contact_section" style="background:#f6f6f6;">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6 col-sm-12  js-scroll slide-left">
+                        <div class="full float-right_img">
+                            <img src="images/full_logo.png" alt="#" style="padding-top: 100px;">
+                        </div>
+                    </div>
+                    <div class="layout_padding col-lg-6 col-md-6 col-sm-12 " style="padding:20px;">
+                        <div class="contact_form">
+                            <form action=""  class="contact-tab-form-inputs">
+                                <fieldset>
+                                    <div class="full field">
+                                        <input type="text" placeholder="Your Name" name="Name" />
+                                    </div>
+                                    <div class="full field">
+                                        <input type="email" placeholder="Email Address" name="Email" />
+                                    </div>
+                                    <div class="full field">
+                                        <input type="phn" placeholder="Phone Number" name="Phone Number" />
+                                    </div>
+                                    <div class="full field message">
+                                        <textarea placeholder="Message" name="Message"></textarea>
+                                    </div>
+                                    <div class="full field button-area">
+                                        <button type="">Send</button>
+                                    </div>
+                                </fieldset>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- end section -->
+
+        <!-- Start Footer -->
+        <footer class="footer-box js-scroll fade-in-bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-6 col-md-6  ">
+                        <div class="footer_blog footer_menu white_fonts">
+                            <h2>Quick links</h2>
+                            <ul>
+                                <li><a href="https://omefunmanuel.com/" target="_blank">> Omefunmanuel.com</a></li>
+                                <li><a target="_blank" href="https://www.cbis.ng/">> Caleb British International
+                                        School</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class=" col-sm-6 col-md-6">
+                        <div class="footer_blog full white_fonts">
+                            <h2>Contact us</h2>
+                            <ul class="full">
+                                <li><img src="images/location_img.png"><span>1, Ola Adebogun Crescent, Lekki-Epe
+                                        Expressway, Abijo GRA, Lagos</span></li>
+                                <li><img src="images/phone_img.png"><span>+2347016900770</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+
+
+            </div>
+            <br>
+            <div class="socialmedia_links ">
+                <a href="https://www.youtube.com/channel/UCvxLrfdPrSNTbLirXRKlU5g" target="_blank"
+                    class="socialmedia_linksfooter"><i class="fa fa-youtube"></i></a>
+                <a href="https://twitter.com/KnowYourBible4/" target="_blank" class="socialmedia_linksfooter"><i
+                        class="fa fa-twitter"></i></a>
+                <a href="https://web.facebook.com/knowyourbible2020/" target="_blank" class="socialmedia_linksfooter"><i
+                        class="fa fa-facebook"></i></a>
+                <a href="https://www.instagram.com/knowyourbible2020/" target="_blank"
+                    class="socialmedia_linksfooter"><i class="fa fa-instagram"></i></a>
+            </div>
+
+        </footer>
+        <!-- End Footer -->
+
+        <div class="footer_bottom">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <p class="crp">Developed by Tochi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="https://web.whatsapp.com/send?phone=2347016900770&text=" target="_blank">
+            <img src="images/whatsapp_logo.png" class="whatsapp">
+        </a>
+        <a href="#" id="scroll-to-top" class="hvr-radial-out"><i class="fa fa-angle-up"></i></a>
+
+
+        <!-- ALL JS FILES -->
+        <script src="js/jquery.min.js"></script>
+        <script src="js/popper.min.js"></script>
+        <script src="js/bootstrap.min.js"></script>
+        <!-- ALL PLUGINS -->
+        <script src="js/jquery.magnific-popup.min.js"></script>
+        <script src="js/jquery.pogo-slider.min.js"></script>
+        <script src="js/slider-index.js"></script>
+        <script src="js/smoothscroll.js"></script>
+        <script src="js/form-validator.min.js"></script>
+        <script src="js/isotope.min.js"></script>
+        <script src="js/images-loded.min.js"></script>
+        <script src="js/custom.js"></script>
+        <script>
+            /* counter js */
+
+            (function ($) {
+                $.fn.countTo = function (options) {
+                    options = options || {};
+
+                    return $(this).each(function () {
+                        // set options for current element
+                        var settings = $.extend({}, $.fn.countTo.defaults, {
+                            from: $(this).data('from'),
+                            to: $(this).data('to'),
+                            speed: $(this).data('speed'),
+                            refreshInterval: $(this).data('refresh-interval'),
+                            decimals: $(this).data('decimals')
+                        }, options);
+
+                        // how many times to update the value, and how much to increment the value on each update
+                        var loops = Math.ceil(settings.speed / settings.refreshInterval),
+                            increment = (settings.to - settings.from) / loops;
+
+                        // references & variables that will change with each update
+                        var self = this,
+                            $self = $(this),
+                            loopCount = 0,
+                            value = settings.from,
+                            data = $self.data('countTo') || {};
+
+                        $self.data('countTo', data);
+
+                        // if an existing interval can be found, clear it first
+                        if (data.interval) {
+                            clearInterval(data.interval);
+                        }
+                        data.interval = setInterval(updateTimer, settings.refreshInterval);
+
+                        // initialize the element with the starting value
+                        render(value);
+
+                        function updateTimer() {
+                            value += increment;
+                            loopCount++;
+
+                            render(value);
+
+                            if (typeof (settings.onUpdate) == 'function') {
+                                settings.onUpdate.call(self, value);
+                            }
+
+                            if (loopCount >= loops) {
+                                // remove the interval
+                                $self.removeData('countTo');
+                                clearInterval(data.interval);
+                                value = settings.to;
+
+                                if (typeof (settings.onComplete) == 'function') {
+                                    settings.onComplete.call(self, value);
+                                }
+                            }
+                        }
+
+                        function render(value) {
+                            var formattedValue = settings.formatter.call(self, value, settings);
+                            $self.html(formattedValue);
+                        }
+                    });
+                };
+
+                $.fn.countTo.defaults = {
+                    from: 0,               // the number the element should start at
+                    to: 0,                 // the number the element should end at
+                    speed: 1000,           // how long it should take to count between the target numbers
+                    refreshInterval: 100,  // how often the element should be updated
+                    decimals: 0,           // the number of decimal places to show
+                    formatter: formatter,  // handler for formatting the value before rendering
+                    onUpdate: null,        // callback method for every time the element is updated
+                    onComplete: null       // callback method for when the element finishes updating
+                };
+
+                function formatter(value, settings) {
+                    return value.toFixed(settings.decimals);
+                }
+            }(jQuery));
+
+            jQuery(function ($) {
+                // custom formatting example
+                $('.count-number').data('countToOptions', {
+                    formatter: function (value, options) {
+                        return value.toFixed(options.decimals).replace(/\B(?=(?:\d{3})+(?!\d))/g, ',');
+                    }
+                });
+
+                // start all the timers
+                $('.timer').each(count);
+
+                function count(options) {
+                    var $this = $(this);
+                    options = $.extend({}, options || {}, $this.data('countToOptions') || {});
+                    $this.countTo(options);
+                }
+            });
+
+
+        </script>
+</body>
+
+</html>
