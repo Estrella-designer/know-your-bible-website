@@ -20,10 +20,10 @@ I began developing the website after recognising an opportunity to make Bible le
 - JavaScript
 - PHP
 
-**My Contributions**
+**My Contributions** <br>
 I developed and experimented with the website's structure, layout, styling and functionality. I worked on its navigation, quiz interface, interactive features and visual presentation.
 This repository documents my early experiments with web development and the development of Know Your Bible before I moved on to exploring mobile application development.
 
-**Project Context**
+**Project Context** <br>
 Know Your Bible later evolved into an Android application developed using Kotlin, XML and Android Studio.
 This repository preserves the website development stage of that journey.
