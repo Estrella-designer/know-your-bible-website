@@ -1,1 +1,29 @@
-This is Know Your Bible an app (Website) that seeks to resuscitate the dying flame of Christian Religious Studies by igniting the curiosity of young people, encouraging them to study their Bibles and grow spiritually, morally, and mentally.
+Know Your Bible
+
+**An educational website designed to make Bible learning more engaging and accessible to young people.**
+
+**About the Project**
+Know Your Bible is a project aimed at encouraging young people to study the Bible through interactive quizzes, educational resources and community activities.
+
+I began developing the website after recognising an opportunity to make Bible learning more approachable and engaging.
+
+**Features**
+- Bible quiz categories for different examinations, including BECE, WAEC, NECO and JAMB.
+- Old Testament and New Testament quiz navigation.
+- About and community information pages.
+- Contact form.
+- Merchandise section.
+
+**Technologies**
+- HTML
+- CSS
+- JavaScript
+- PHP
+
+**My Contributions**
+I developed and experimented with the website's structure, layout, styling and functionality. I worked on its navigation, quiz interface, interactive features and visual presentation.
+This repository documents my early experiments with web development and the development of Know Your Bible before I moved on to exploring mobile application development.
+
+**Project Context**
+Know Your Bible later evolved into an Android application developed using Kotlin, XML and Android Studio.
+This repository preserves the website development stage of that journey.
