@@ -1,0 +1,197 @@
+/* Starter */
+:root{
+    font-size: 62.5%;
+}
+
+*{
+    box-sizing: border-box;
+    font-family: sans-serif, Arial, Helvetica;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+body{
+    overflow-x: hidden;
+    user-select: none;
+    background: #cedde4;
+}
+
+h1,
+h2,
+h3,
+h4{
+    margin-bottom: 1rem;
+}
+
+h1{
+    font-size: 2.5rem;
+    color:#45376c;
+    margin-bottom: 5rem;
+    font-weight: 900;
+    font-family: 'Fredoka One', arial;
+}
+
+h1 > span{
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+h2{
+    font-size: 2.2rem;
+    margin-bottom: 4rem;
+    font-weight: 700;
+}
+
+h3{
+    font-size: 0.5rem;
+    font-weight: 500;
+}
+
+/* Utilities*/
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.container > *{
+    width: 100%;
+}
+
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-center{
+    justify-content: center;
+    align-items: center;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.hidden{
+    display: none;
+}
+
+/* buttons */
+.btn{
+    font-size: 2.5rem;
+    padding: 3rem ;
+    width: 30rem;
+    text-align: center;
+    font-weight: 600;
+    border: 0.5rem solid #6796b8;
+    text-decoration: none;
+    color: white;
+    background-color:#9ac1de;
+    box-shadow: 0 0.4rem 1.4rem 0 rgba(168, 155, 213, 0.5);
+    margin: 1.5rem;
+    font-family: 'Fuzzy Bubbles', cursive;
+    border-radius: 2rem;
+    animation: breathingbox 2s infinite;
+}
+
+.btn:nth-child(odd){
+    border-color:#9288ae; 
+    background:#aba1c8;
+}
+
+@keyframes breathingbox {
+
+    0%{
+        padding:3rem;
+    }
+    50%{
+        padding:3.5rem;
+    }
+
+    100%{
+        padding:3rem;
+    }
+}
+
+/* waves */
+
+section{
+    width: 100%;
+    height: 20vh;
+    background: transparent;
+    overflow: hidden;
+}
+
+section .wave{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 10rem;
+    background: url(../../images/wave.png);
+    background-size: 100rem 10rem;
+}
+
+section .wave.wave1{
+    animation:  animate 30s linear infinite;
+    z-index: 1000;
+    opacity: 1;
+    animation-delay: 0s;
+    bottom: 0;
+}
+
+@keyframes animate{
+
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: 100rem;
+    }
+}
+
+
+section .wave.wave2{
+    animation:  animate2 15s linear infinite;
+    z-index: 999;
+    opacity: 0.5;
+    animation-delay: -5s;
+    bottom: 1rem;
+}
+
+
+@keyframes animate2{
+
+    0%{
+        background-position-x: 0;
+    }
+    100%{
+        background-position-x: -100rem;
+    }
+}
+
+section .wave.wave3{
+    animation:  animate2 15s linear infinite;
+    z-index: 998;
+    opacity: 0.7;
+    animation-delay: -2s;
+    bottom: 15;
+}
+
+section .wave.wave4{
+    animation:  animate2 5s linear infinite;
+    z-index: 997;
+    opacity: 0.7;
+    animation-delay: -2s;
+    bottom: 2rem;
+}

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0 user-scalable=0">
+
+    <!-- Site Metas -->
+    <title>Know Your Bible - BECE 2020 Old Testament Quiz</title>
+
+    <!--CSS Files-->
+    <link rel="stylesheet" href="../../../css/quiz.css" >
+    <link rel="stylesheet" href="../../../css/responsive.css" >
+
+    <!-- Site Icons -->
+    <link rel="shortcut icon" href="#" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="#" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../../favicon_io/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../../favicon_io/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../../favicon_io/favicon-16x16.png">
+    <link rel="manifest" href="../../../../favicon_io/site.webmanifest">
+
+    <!--Fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Fuzzy+Bubbles:wght@400;700&display=swap" rel="stylesheet"> 
+</head>
+<body>
+
+    <div class="container">
+
+        <div id="loader"></div>
+        
+
+        <div id="game" class="justify-center flex-column hidden">
+
+            <div id="hud">
+                <div id="hud-item">
+                    <p id="progressText" class="hud-prefix">
+                        Question
+                    </p>
+                    <div id="progressBar">
+                        <div id="progressBarFull">
+                        </div>
+                    </div>
+                    </h1>
+                </div>
+                <div id="hud-item">
+                    <p class="hud-prefix">
+                        Score
+                    </p>
+                    <h1 class="hud-main-text" id="score">
+                        0
+                    </h1>
+                </div>
+            </div>
+
+            <h2 id="question">What is the answer to this question?</h2>
+
+            <div class="choice-container">
+                <p class="choice-prefix">A</p>
+                <p class="choice-text" style="color: #1769a5;" data-number="1">Choice 1</p>
+            </div>
+            <div class="choice-container">
+                <p class="choice-prefix" style="background: #1769a5;" >B</p>
+                <p class="choice-text" data-number="2">Choice 2</p>
+            </div>
+            <div class="choice-container">
+                <p class="choice-prefix" >C</p>
+                <p class="choice-text" style="color: #1769a5;" data-number="3">Choice 3</p>
+            </div>
+            <div class="choice-container">
+                <p class="choice-prefix" style="background: #1769a5;">D</p>
+                <p class="choice-text" data-number="4">Choice 4</p>
+            </div>
+            <div class="choice-container">
+                <p class="choice-prefix" >E</p>
+                <p class="choice-text" style="color: #1769a5;" data-number="5">Choice 5</p>
+            </div>
+            
+        </div>
+
+    </div>
+
+    <!--Question Length-->
+    <p id="max-question">60</p>
+
+    <!--JS Files-->
+    <script src="../../../js/quiz.js"></script>
+    
+
+</body>
+</html>

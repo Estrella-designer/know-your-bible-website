@@ -1,0 +1,233 @@
+/* Starter */
+:root{
+    font-size: 62.5%;
+}
+
+*{
+    box-sizing: border-box;
+    font-family: sans-serif, Arial, Helvetica;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+body{
+    overflow-x: hidden;
+    user-select: none;
+    background: #d3cee4;
+}
+
+h1,
+h2,
+h3,
+h4{
+    margin-bottom: 1rem;
+}
+
+h1{
+    font-size: 2.5rem;
+    color:#45376c;
+    margin-bottom: 5rem;
+    font-weight: 900;
+    font-family: 'Fredoka One', arial;
+}
+
+h1 > span{
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+h2{
+    font-size: 2.2rem;
+    margin-bottom: 4rem;
+    font-weight: 700;
+}
+
+h3{
+    font-size: 0.5rem;
+    font-weight: 500;
+}
+
+/* Utilities*/
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 80rem;
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+.container > *{
+    width: 100%;
+}
+
+.flex-column{
+    display: flex;
+    flex-direction: column;
+}
+
+.flex-center{
+    justify-content: center;
+    align-items: center;
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.hidden{
+    display: none;
+}
+
+/* Question container */
+
+.choice-container{
+    display: flex;
+    margin-bottom: 0.5rem;
+    width: 100%;
+    font-size: 1.8rem;
+    border: 0.1rem solid rgba(211,206,228, 0.25);
+    background-color: white;
+}
+
+.choice-container:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+#question{
+    color: black;
+    font-weight: 900;
+    font-size: 2rem;
+    font-family: 'Fredoka One', arial;
+}
+
+.choice-prefix{
+    padding: 1.5rem 2.5rem;
+    background: #45376c;
+    color: white;
+    font-family: 'Fuzzy Bubbles', cursive;
+}
+
+.choice-text{
+    padding: 1rem;
+    font-weight: 600;
+    color:  #45376c;
+    width: 100%;
+    font-family: 'Fuzzy Bubbles', cursive;
+}
+
+.correct{
+    background-color: #abf0bc;
+}
+
+.incorrect{
+    background-color: #f8d7da;
+
+}
+
+#max-question{
+    display: none;
+}
+
+/* HUD */
+
+#hud{
+    display: flex;
+    justify-content: space-between;
+}
+
+.hud-prefix{
+    text-align: center;
+    font-size: 2rem;
+    color: #1769a5;
+    font-weight: 600;
+    font-family: 'Fredoka One', arial;
+}
+
+.hud-main-text{
+    margin-top: 1.5rem;
+    text-align: center;
+    font-family: 'Fredoka One', arial;
+}
+
+#progressBar{
+    width: 15rem;
+    height: 4rem;
+    border: 0.3rem solid #45376c;
+    border-radius: 0.2rem;
+    margin-top: 1rem;
+}
+
+#progressBarFull{
+    height: 3.4rem;
+    background-color: #45376c;
+    border-radius: 0.2rem;
+    width: 0%;
+} 
+
+/* End Screen */
+
+#finalScore{
+    font-size: 4rem;
+    font-family: 'Fredoka One', arial;
+}
+
+.btn{
+    font-size: 1.8rem;
+    padding: 1.5rem ;
+    width: 20rem;
+    text-align: center;
+    font-weight: 600;
+    border: 0.3rem solid #6796b8;
+    text-decoration: none;
+    color: white;
+    background-color:#9ac1de;
+    box-shadow: 0 0.4rem 1.4rem 0 rgba(168, 155, 213, 0.5);
+    margin-bottom: 1rem;
+    font-family: 'Fredoka One', arial;
+}
+
+/* Loader */
+#loader{
+    border: 1.6rem solid white;
+    border-radius: 50%;
+    border-top: 1.6rem solid #1769a5;
+    width: 12rem;
+    height: 12rem;
+    animation: spin 2s linear infinite;
+}
+
+@keyframes spin{
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+/* Choice-page waves */
+.wave-section{
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: #3586ff;
+    overflow: hidden;
+}
+
+.wave-section .wave{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* selection-page*/
