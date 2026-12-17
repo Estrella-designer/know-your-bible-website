@@ -20,7 +20,7 @@ login_btn2.addEventListener("click", () => {
     container.classList.remove("register-mode2");
 })
 
-// Your web app's Firebase configuration
+// Web app's Firebase configuration
 const firebaseConfig = {
     apiKey: "REDACTED",
     authDomain: "REDACTED",
