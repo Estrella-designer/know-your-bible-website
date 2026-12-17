@@ -22,13 +22,13 @@ login_btn2.addEventListener("click", () => {
 
 // Web app's Firebase configuration
 const firebaseConfig = {
-    apiKey: "REDACTED",
-    authDomain: "REDACTED",
-    projectId: "REDACTED",
-    storageBucket: "REDACTED",
-    messagingSenderId: "REDACTED",
-    appId: "REDACTED"
-};
+    apiKey: "API_KEY",
+    authDomain: "AUTH_DOMAIN",
+    projectId: "PROJECT_ID",
+    storageBucket: "STORAGE_BUCKET",
+    messagingSenderId: "MESSAGE_SENDER_ID",
+    appId: "APP_ID"
+};//Real values are located in local file
 
 // Initialize Firebase
 const app = initializeApp(firebaseConfig);
