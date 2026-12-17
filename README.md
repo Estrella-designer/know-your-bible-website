@@ -20,6 +20,10 @@ I began developing the website after recognising an opportunity to make Bible le
 - JavaScript
 - PHP
 
+**Firebase Configuration** <br>
+The application uses Firebase Authentication alongside Realtime Database.  <br>
+For security and project-management reasons, the actual Firebase configuration has been excluded from this public repository. The configuration values in the source code have been replaced with placeholders; therefore, the authentication features will not function without valid Firebase configuration values.
+
 **My Contributions** <br>
 I developed and experimented with the website's structure, layout, styling and functionality. I worked on its navigation, quiz interface, interactive features and visual presentation. <br>
 This repository documents my early experiments with web development and the development of Know Your Bible before I moved on to exploring mobile application development.
